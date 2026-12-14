@@ -1,0 +1,2 @@
+transaction_id,customer_id,timestamp,amount,channel,status,errors
+T009,C106,2026-12-13 13:00:00,abc,UPI,Success,Invalid amount

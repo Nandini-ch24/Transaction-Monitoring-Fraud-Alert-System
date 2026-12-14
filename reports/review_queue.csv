@@ -1,0 +1,15 @@
+transaction_id,customer_id,timestamp,amount,channel,status,rule,reason,priority
+T003,C103,2026-12-13 10:40:00,75000,UPI,Success,HIGH_AMOUNT,Transaction amount 75000.0 exceeds the threshold of 50000,High
+T011,C108,2026-12-13 13:10:00,90000,UPI,Success,HIGH_AMOUNT,Transaction amount 90000.0 exceeds the threshold of 50000,High
+T005,C104,2026-12-13 11:03:00,3000,UPI,Success,REPEATED_TRANSACTION,Repeated transaction within 5 minutes,Medium
+T007,C105,2026-12-13 12:05:00,2500,Card,Failed,REPEATED_TRANSACTION,Repeated transaction within 5 minutes,Medium
+T008,C105,2026-12-13 12:10:00,3000,UPI,Failed,REPEATED_TRANSACTION,Repeated transaction within 5 minutes,Medium
+T013,C109,2026-12-13 13:17:00,2500,Card,Success,REPEATED_TRANSACTION,Repeated transaction within 5 minutes,Medium
+T015,C110,2026-12-13 13:22:00,2000,UPI,Failed,REPEATED_TRANSACTION,Repeated transaction within 5 minutes,Medium
+T016,C110,2026-12-13 13:24:00,3000,Card,Failed,REPEATED_TRANSACTION,Repeated transaction within 5 minutes,Medium
+T006,C105,2026-12-13 12:00:00,1500,UPI,Failed,MULTIPLE_FAILED_TRANSACTIONS,Customer has 3 failedtransactions,High
+T007,C105,2026-12-13 12:05:00,2500,Card,Failed,MULTIPLE_FAILED_TRANSACTIONS,Customer has 3 failedtransactions,High
+T008,C105,2026-12-13 12:10:00,3000,UPI,Failed,MULTIPLE_FAILED_TRANSACTIONS,Customer has 3 failedtransactions,High
+T014,C110,2026-12-13 13:20:00,1000,UPI,Failed,MULTIPLE_FAILED_TRANSACTIONS,Customer has 3 failedtransactions,High
+T015,C110,2026-12-13 13:22:00,2000,UPI,Failed,MULTIPLE_FAILED_TRANSACTIONS,Customer has 3 failedtransactions,High
+T016,C110,2026-12-13 13:24:00,3000,Card,Failed,MULTIPLE_FAILED_TRANSACTIONS,Customer has 3 failedtransactions,High

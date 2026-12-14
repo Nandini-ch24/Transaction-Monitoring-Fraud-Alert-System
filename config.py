@@ -1,0 +1,4 @@
+#Transaction Monitoring configuration
+AMOUNT_THRESHOLD = 50000
+REPEAT_TIME_WINDOW = 5
+FAILED_TRANSACTION_LIMIT = 3
